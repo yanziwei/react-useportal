@@ -7,6 +7,9 @@
     "type": "git",
     "url": "https://github.com/alex-cory/react-useportal.git"
   },
+  "bugs": {
+    "url": "https://github.com/iamthesiz/react-useportal/issues"
+  },
   "description": "🌀 React hook for Portals",
   "author": "Alex Cory <results@alexcory.com>",
   "license": "MIT",
